@@ -1,0 +1,3 @@
+bac2ed23d05ff6d13e500228ec930a8a00f46b0be60c5585caa7161f769983d9  Nixtand-Hub-2.2.0-win-x64.zip
+cfc749b826ac16f98852a0ef02cafb797fda0e648aebb1ea54697e270d9cbb57  Kinetic-1.0.1-win-x64.zip
+b6f1d9997d12f88c786a9a198c8ecef84257837dadf7fc497fda5dd0251974c3  Frostvik-2.1.0-win-x64.zip
